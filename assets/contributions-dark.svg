@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="148" viewBox="0 0 720 148" role="img" aria-label="6 contributions today, 299 this week, 310 this month">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="148" viewBox="0 0 720 148" role="img" aria-label="14 contributions today, 307 this week, 318 this month">
   <defs>
     <pattern id="rail-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1f2633" stroke-width="2.2" /></pattern>
     <pattern id="card-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1b212c" stroke-width="2.2" /></pattern>
@@ -44,19 +44,19 @@
     <rect x="80.5" y="20.5" width="107" height="107" rx="9.5" fill="none" stroke="#30363d" stroke-width="1" />
     <g>
     <g class="slide d1">
-      <text x="210" y="76" class="s" font-size="58" font-weight="800" letter-spacing="-2" fill="#f0f6fc">6</text>
+      <text x="210" y="76" class="s" font-size="58" font-weight="800" letter-spacing="-2" fill="#f0f6fc">14</text>
       <text x="211" y="99" class="s" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#8b949e">CONTRIBUTIONS TODAY</text>
       <circle cx="214.5" cy="116" r="3" fill="#3fb950" />
       <text x="223" y="119.5" class="m" font-size="9.5" font-weight="500" letter-spacing="0.6" fill="#6e7681">DEC 26 · UTC+8</text>
     </g>
     <g class="slide d2">
-      <text x="210" y="76" class="s" font-size="52" font-weight="800" letter-spacing="-2" fill="#f0f6fc">299</text>
+      <text x="210" y="76" class="s" font-size="52" font-weight="800" letter-spacing="-2" fill="#f0f6fc">307</text>
       <text x="211" y="99" class="s" font-size="9.5" font-weight="600" letter-spacing="1.15" fill="#8b949e">CONTRIBUTIONS THIS WEEK</text>
       <circle cx="214.5" cy="116" r="3" fill="#3fb950" />
       <text x="223" y="119.5" class="m" font-size="9.5" font-weight="500" letter-spacing="0.6" fill="#6e7681">THIS WEEK · UTC+8</text>
     </g>
     <g class="slide d3">
-      <text x="210" y="76" class="s" font-size="52" font-weight="800" letter-spacing="-2" fill="#f0f6fc">310</text>
+      <text x="210" y="76" class="s" font-size="52" font-weight="800" letter-spacing="-2" fill="#f0f6fc">318</text>
       <text x="211" y="99" class="s" font-size="9.5" font-weight="600" letter-spacing="1.15" fill="#8b949e">CONTRIBUTIONS THIS MONTH</text>
       <circle cx="214.5" cy="116" r="3" fill="#3fb950" />
       <text x="223" y="119.5" class="m" font-size="9.5" font-weight="500" letter-spacing="0.6" fill="#6e7681">DEC 2026 · UTC+8</text>
@@ -67,7 +67,7 @@
     <rect x="374" y="115" width="10" height="2" rx="1" fill="#f0f6fc" class="pip d3" />
     <line x1="394" y1="20" x2="394" y2="128" stroke="#21262d" stroke-width="1" />
     <text x="416" y="31" class="m" font-size="9" font-weight="600" letter-spacing="1.2" fill="#6e7681">LAST 18 WEEKS</text>
-    <text x="637.5" y="31" text-anchor="end" class="m" font-size="9" font-weight="600" letter-spacing="0.6" fill="#8b949e">371 / YR</text>
+    <text x="637.5" y="31" text-anchor="end" class="m" font-size="9" font-weight="600" letter-spacing="0.6" fill="#8b949e">379 / YR</text>
     <g>
     <rect x="416.0" y="44.0" width="9" height="9" rx="2" fill="#1b2028"><title>2026-08-23: 0</title></rect>
     <rect x="416.0" y="56.5" width="9" height="9" rx="2" fill="#1b2028"><title>2026-08-24: 0</title></rect>
@@ -194,7 +194,7 @@
     <rect x="628.5" y="81.5" width="9" height="9" rx="2" fill="#f0f6fc"><title>2026-12-23: 127</title></rect>
     <rect x="628.5" y="94.0" width="9" height="9" rx="2" fill="#f0f6fc"><title>2026-12-24: 59</title></rect>
     <rect x="628.5" y="106.5" width="9" height="9" rx="2" fill="#f0f6fc"><title>2026-12-25: 29</title></rect>
-    <rect x="628.5" y="119.0" width="9" height="9" rx="2" fill="#3a414c" stroke="#f0f6fc" stroke-width="1.15"><title>2026-12-26: 6</title></rect>
+    <rect x="628.5" y="119.0" width="9" height="9" rx="2" fill="#6e7681" stroke="#f0f6fc" stroke-width="1.15"><title>2026-12-26: 14</title></rect>
     </g>
   </g>
   <rect x="60.5" y="0.5" width="599" height="147" rx="14" fill="none" stroke="#272d36" stroke-width="1" />
