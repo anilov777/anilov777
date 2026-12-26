@@ -67,7 +67,7 @@
     <rect x="374" y="115" width="10" height="2" rx="1" fill="#1f2328" class="pip d3" />
     <line x1="394" y1="20" x2="394" y2="128" stroke="#e5e9ee" stroke-width="1" />
     <text x="416" y="31" class="m" font-size="9" font-weight="600" letter-spacing="1.2" fill="#8c959f">LAST 18 WEEKS</text>
-    <text x="637.5" y="31" text-anchor="end" class="m" font-size="9" font-weight="600" letter-spacing="0.6" fill="#656d76">365 / YR</text>
+    <text x="637.5" y="31" text-anchor="end" class="m" font-size="9" font-weight="600" letter-spacing="0.6" fill="#656d76">367 / YR</text>
     <g>
     <rect x="416.0" y="44.0" width="9" height="9" rx="2" fill="#ebedf0"><title>2026-08-23: 0</title></rect>
     <rect x="416.0" y="56.5" width="9" height="9" rx="2" fill="#ebedf0"><title>2026-08-24: 0</title></rect>
@@ -194,6 +194,7 @@
     <rect x="628.5" y="81.5" width="9" height="9" rx="2" fill="#1f2328"><title>2026-12-23: 127</title></rect>
     <rect x="628.5" y="94.0" width="9" height="9" rx="2" fill="#1f2328"><title>2026-12-24: 59</title></rect>
     <rect x="628.5" y="106.5" width="9" height="9" rx="2" fill="#1f2328"><title>2026-12-25: 29</title></rect>
+    <rect x="628.5" y="119.0" width="9" height="9" rx="2" fill="#c8d1d9" stroke="#1f2328" stroke-width="1.15"><title>2026-12-26: 2</title></rect>
     </g>
   </g>
   <rect x="60.5" y="0.5" width="599" height="147" rx="14" fill="none" stroke="#d0d7de" stroke-width="1" />
