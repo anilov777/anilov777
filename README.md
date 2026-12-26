@@ -10,9 +10,9 @@
 
 <div data-importer="techs" align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2" />
-    <img width="720" alt="Tech stack: Rust, Python, TypeScript, XGBoost, Ollama, pgvector, Docker, Git, Google Cloud" src="./assets/stack-light.svg?v=2" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=3" />
+    <img width="720" alt="Tech stack: Rust, Python, TypeScript, Docker, Git, Google Cloud" src="./assets/stack-light.svg?v=3" />
   </picture>
 </div>
 
