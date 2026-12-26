@@ -32,6 +32,7 @@ const ICONS = {
 
 const STACK_ROWS = [
   {
+    title: "learning & using",
     widths: [194, 196, 194],
     items: [
       { label: "RUST", icon: "rust", accent: "#F74C00" },
@@ -40,6 +41,7 @@ const STACK_ROWS = [
     ],
   },
   {
+    title: "ai & data",
     widths: [194, 196, 194],
     items: [
       { label: "XGBOOST", accent: "#10B981" },
@@ -48,6 +50,7 @@ const STACK_ROWS = [
     ],
   },
   {
+    title: "workflow & cloud",
     widths: [194, 196, 194],
     items: [
       { label: "DOCKER", icon: "docker", accent: "#2496ED" },
@@ -289,14 +292,20 @@ function renderHeader(themeName) {
 
 function renderStack(themeName) {
   const t = THEMES[themeName];
+  const labelH = 14;
   const rowH = 30;
   const colGap = 8;
-  const rowGap = 8;
-  const H = 1 + STACK_ROWS.length * rowH + (STACK_ROWS.length - 1) * rowGap + 1;
+  const blockGap = 14;
+  const blockH = labelH + rowH;
+  const H = 2 + STACK_ROWS.length * blockH + (STACK_ROWS.length - 1) * blockGap + 2;
 
   const chips = [];
   STACK_ROWS.forEach((row, rIdx) => {
-    const y = 1 + rIdx * (rowH + rowGap);
+    const blockY = 2 + rIdx * (blockH + blockGap);
+    const y = blockY + labelH;
+    chips.push(
+      `  <text x="${CONTENT_X}" y="${blockY + 9}" class="m" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="${t.metaText}">${esc(row.title)}</text>`
+    );
     let curX = CONTENT_X;
     row.items.forEach((item, cIdx) => {
       const w = row.widths[cIdx];
